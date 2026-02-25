@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Email Spam Detector</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white flex items-center justify-center h-screen">
+  <div class="bg-gray-800 p-8 rounded-2xl shadow-lg w-96 text-center">
+    <h1 class="text-2xl font-semibold mb-4 text-teal-400">Email Spam Detection</h1>
+    <form action="/predict" method="POST">
+      <textarea name="message" class="w-full p-3 rounded bg-gray-700 text-white mb-4" rows="5" placeholder="Enter your email text..."></textarea>
+      <button type="submit" class="bg-teal-500 hover:bg-teal-600 px-4 py-2 rounded font-semibold">Check</button>
+    </form>
+    {% if prediction %}
+      <p class="mt-4 text-lg font-bold text-yellow-400">{{ prediction }}</p>
+    {% endif %}
+  </div>
+</body>
+</html>
