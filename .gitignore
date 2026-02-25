@@ -1,0 +1,15 @@
+# Virtual environment folders
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model + dataset files (optional if you don’t want to push them)
+*.pkl
+*.csv
+
+# OS-specific files
+.DS_Store
+Thumbs.db

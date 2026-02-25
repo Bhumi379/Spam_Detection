@@ -6,7 +6,7 @@ import nltk
 nltk.download('stopwords')
 
 # 1️⃣ Load dataset
-data = pd.read_csv("spam.csv", encoding="latin-1")[['Category', 'Message']]
+data = pd.read_csv("spam.csv", encoding="latin-1")[['v1', 'v2']]
 data.columns = ['label', 'text']
 
 # 2️⃣ Clean text

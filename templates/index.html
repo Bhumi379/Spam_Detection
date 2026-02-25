@@ -13,7 +13,7 @@
       <button type="submit" class="bg-teal-500 hover:bg-teal-600 px-4 py-2 rounded font-semibold">Check</button>
     </form>
     {% if prediction %}
-      <p class="mt-4 text-lg font-bold text-yellow-400">{{ prediction }}</p>
+      <p class="mt-4 text-lg font-bold {{ color }}">{{ prediction }}</p>
     {% endif %}
   </div>
 </body>
